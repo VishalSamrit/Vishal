@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".recycler_item">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/constraintLayout"
+        android:layout_marginTop="60dp">
+
+        <TextView
+            android:id="@+id/viewName"
+            android:layout_width="271dp"
+            android:layout_height="47dp"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Document View"
+            android:textColor="@color/yellow"
+            android:textSize="33sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.657"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/row1"
+            android:layout_width="0dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="23dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/viewName">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/recCard"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginVertical="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:id="@+id/recImage"
+                    android:src="@drawable/hostelpic"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearanceOverlay="@style/roundedImageViewRounded"/>
+
+                <TextView
+                    android:id="@+id/recTitle"
+                    android:layout_width="165dp"
+                    android:layout_height="37dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_toEndOf="@id/recImage"
+                    android:text="Name"
+                    android:textColor="@color/blue"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/recPriority"
+                    android:layout_width="93dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_toEndOf="@id/recTitle"
+                    android:text="Contact"
+                    android:textAlignment="center"
+                    android:textColor="@color/lavender"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/recDesc"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/recTitle"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginBottom="12dp"
+                    android:layout_toEndOf="@id/recImage"
+                    android:maxLines="1"
+                    android:text="DocName"
+                    android:textColor="@color/yellow"
+                    android:textSize="15sp" />
+            </RelativeLayout>
+
+
+        </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row11"
+            android:layout_width="0dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="0dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/row1">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/recCard1"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    >
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:id="@+id/recImage1"
+                        android:src="@drawable/hostelpic"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/roundedImageViewRounded"/>
+
+                    <TextView
+                        android:id="@+id/recTitle1"
+                        android:layout_width="165dp"
+                        android:layout_height="37dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recImage1"
+                        android:text="Name"
+                        android:textColor="@color/blue"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/recPriority1"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recTitle1"
+                        android:text="Contact"
+                        android:textAlignment="center"
+                        android:textColor="@color/lavender"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/recDesc1"
+                        android:layout_width="141dp"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/recTitle1"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginBottom="12dp"
+                        android:layout_toEndOf="@id/recImage1"
+                        android:maxLines="1"
+                        android:text="DocName"
+                        android:textColor="@color/yellow"
+                        android:textSize="15sp" />
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row12"
+            android:layout_width="0dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="0dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/row11">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/recCard2"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:id="@+id/recImage2"
+                        android:src="@drawable/hostelpic"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/roundedImageViewRounded"/>
+
+                    <TextView
+                        android:id="@+id/recTitle2"
+                        android:layout_width="165dp"
+                        android:layout_height="37dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recImage2"
+                        android:text="Name"
+                        android:textColor="@color/blue"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/recPriority2"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recTitle2"
+                        android:text="Contact"
+                        android:textAlignment="center"
+                        android:textColor="@color/lavender"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/recDesc2"
+                        android:layout_width="141dp"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/recTitle2"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginBottom="12dp"
+                        android:layout_toEndOf="@id/recImage2"
+                        android:maxLines="1"
+                        android:text="DocName"
+                        android:textColor="@color/yellow"
+                        android:textSize="15sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row13"
+            android:layout_width="0dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="0dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/row12">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/recCard3"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:id="@+id/recImage3"
+                        android:src="@drawable/hostelpic"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/roundedImageViewRounded"/>
+
+                    <TextView
+                        android:id="@+id/recTitle3"
+                        android:layout_width="165dp"
+                        android:layout_height="37dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recImage3"
+                        android:text="Name"
+                        android:textColor="@color/blue"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/recPriority3"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recTitle3"
+                        android:text="Contact"
+                        android:textAlignment="center"
+                        android:textColor="@color/lavender"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/recDesc3"
+                        android:layout_width="141dp"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/recTitle3"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginBottom="12dp"
+                        android:layout_toEndOf="@id/recImage3"
+                        android:maxLines="1"
+                        android:text="DocName"
+                        android:textColor="@color/yellow"
+                        android:textSize="15sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row14"
+            android:layout_width="0dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="0dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/row13">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/recCard4"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:id="@+id/recImage4"
+                        android:src="@drawable/hostelpic"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/roundedImageViewRounded"/>
+
+                    <TextView
+                        android:id="@+id/recTitle4"
+                        android:layout_width="165dp"
+                        android:layout_height="37dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recImage4"
+                        android:text="Name"
+                        android:textColor="@color/blue"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/recPriority4"
+                        android:layout_width="93dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toEndOf="@id/recTitle4"
+                        android:text="Contact"
+                        android:textAlignment="center"
+                        android:textColor="@color/lavender"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/recDesc4"
+                        android:layout_width="141dp"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/recTitle4"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginBottom="12dp"
+                        android:layout_toEndOf="@id/recImage4"
+                        android:maxLines="1"
+                        android:text="DocName"
+                        android:textColor="@color/yellow"
+                        android:textSize="15sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

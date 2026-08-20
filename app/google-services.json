@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473778974579",
+    "project_id": "vishal1-aaccd",
+    "storage_bucket": "vishal1-aaccd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473778974579:android:e2aa1bbf8847c04b361f06",
+        "android_client_info": {
+          "package_name": "com.example.vishal1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApKAftpEF0GBQcUNQYo1vkXgbXgFj-Hhk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
